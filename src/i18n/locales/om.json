@@ -1,0 +1,52 @@
+{
+  "app": {
+    "name": "ዕይታ-ET Braille Translator",
+    "tagline": "Gosa daldalaa afaan baay'ee qaban"
+  },
+  "nav": {
+    "home": "Mana",
+    "translate": "Hiika",
+    "academy": "Akkaademii",
+    "dashboard": "Daashboordii",
+    "admin": "Bulchiinsa",
+    "settings": "Qindeeffannoo"
+  },
+  "translate": {
+    "title": "Bakka Hiikaa",
+    "textToBraille": "Barruu gara Braille",
+    "brailleToText": "Braille gara Barruu",
+    "input": "Galchi",
+    "output": "Bifa",
+    "translate": "Hiiki"
+  },
+  "home": {
+    "startTranslating": "Hiika Jalqabsiisuu",
+    "learnBraille": "Braille Baradhuu",
+    "languagesSupported": "Afaan Waliin Hojjatan",
+    "yourTranslations": "Hiika Keessan",
+    "availableLessons": "Barumsa Argamoo",
+    "features": "Fe'umsa",
+    "powerfulFeatures": "Fe'umsa Cimaa",
+    "textToBrailleDesc": "Barruu gara Braille yeroo sana hiiki",
+    "brailleToTextDesc": "Braille gara barruu jijjirsi",
+    "voiceToBrailleDesc": "Sagalee gara Braille hiiki",
+    "imageToBrailleDesc": "Suuraa gara Braille jijjirsi",
+    "tryIt": "Itti fayyadami →",
+    "multiLanguageSupport": "Gargaarsa Afaan Baay'ee",
+    "multiLanguageDesc": "Afaan Oromoo, Afaan Amaaraa, Tigrinya, Afar, Soomaali, Afaan Ingiriizii, Afaan Arabaa fi kan biroo gargaara",
+    "realTimeTranslation": "Hiika Yeroo Sanaa",
+    "realTimeDesc": "Hiika yeroo sanaa agarsiisa fi gorsa ogummaa qaban waliin",
+    "interactiveLearning": "Barumsa Walitti Fufiinsa Qaban",
+    "interactiveDesc": "Barumsa tapha, madaalliifi hordoffii oomishaa"
+  },
+  "common": {
+    "save": "Qabsiisuu",
+    "cancel": "Haqiisuu",
+    "delete": "Haquu",
+    "edit": "Garaagaruu",
+    "close": "Cufuu",
+    "back": "Duubatti",
+    "next": "Kan itti aanu",
+    "previous": "Kan duraan"
+  }
+}

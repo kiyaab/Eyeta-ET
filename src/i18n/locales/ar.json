@@ -1,0 +1,55 @@
+{
+  "app": {
+    "name": "ዕይታ-ET Braille Translator",
+    "tagline": "منصة ترجمة برايل متعددة اللغات عالمية المستوى"
+  },
+  "nav": {
+    "home": "الرئيسية",
+    "translate": "ترجمة",
+    "academy": "الأكاديمية",
+    "dashboard": "لوحة التحكم",
+    "admin": "المسؤول",
+    "settings": "الإعدادات"
+  },
+  "translate": {
+    "title": "مساحة الترجمة",
+    "textToBraille": "نص إلى برايل",
+    "brailleToText": "برايل إلى نص",
+    "input": "الإدخال",
+    "output": "الإخراج",
+    "translate": "ترجم",
+    "clear": "مسح",
+    "copy": "نسخ",
+    "download": "تحميل"
+  },
+  "home": {
+    "startTranslating": "ابدأ الترجمة",
+    "learnBraille": "تعلم برايل",
+    "languagesSupported": "اللغات المدعومة",
+    "yourTranslations": "ترجماتك",
+    "availableLessons": "الدروس المتاحة",
+    "features": "الميزات",
+    "powerfulFeatures": "ميزات قوية",
+    "textToBrailleDesc": "ترجم النص إلى برايل فوراً",
+    "brailleToTextDesc": "حول برايل إلى نص",
+    "voiceToBrailleDesc": "إدخال الصوت إلى ترجمة برايل",
+    "imageToBrailleDesc": "حول الصور إلى برايل",
+    "tryIt": "جربه →",
+    "multiLanguageSupport": "دعم متعدد اللغات",
+    "multiLanguageDesc": "يدعم الأمهرية، الأورومية، التغرينية، العفارية، الصومالية، الإنجليزية، العربية والمزيد",
+    "realTimeTranslation": "الترجمة الفورية",
+    "realTimeDesc": "ترجمة فورية مع معاينة مباشرة واقتراحات ذكية",
+    "interactiveLearning": "التعلم التفاعلي",
+    "interactiveDesc": "دروس ممتعة، اختبارات وتتبع التقدم"
+  },
+  "common": {
+    "save": "حفظ",
+    "cancel": "إلغاء",
+    "delete": "حذف",
+    "edit": "تعديل",
+    "close": "إغلاق",
+    "back": "رجوع",
+    "next": "التالي",
+    "previous": "السابق"
+  }
+}

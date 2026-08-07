@@ -1,0 +1,70 @@
+{
+  "app": {
+    "name": "ዕይታ-ET Braille Translator",
+    "tagline": "የአለም ክፍል ብራይል ትርጉም መድረክ"
+  },
+  "nav": {
+    "home": "መነሻ",
+    "translate": "ትርጉም",
+    "academy": "አካዳሚ",
+    "dashboard": "ዳሽቦርድ",
+    "admin": "አስተዳዳሪ",
+    "settings": "ቅንብሮች"
+  },
+  "translate": {
+    "title": "የትርጉም የስራ ቦታ",
+    "textToBraille": "ጽሁፍ ወደ ብራይል",
+    "brailleToText": "ብራይል ወደ ጽሁፍ",
+    "voiceToBraille": "ድምፅ ወደ ብራይል",
+    "speechToText": "ድምፅ ወደ ጽሁፍ",
+    "imageToBraille": "ምስል ወደ ብራይል",
+    "fileTranslation": "ፋይል ትርጉም",
+    "input": "ግቤት",
+    "output": "ውጤት",
+    "translate": "ተርጉም",
+    "clear": "አጽዳ",
+    "copy": "መሳል",
+    "download": "ማውረድ",
+    "sourceLanguage": "የመነሻ ቋንቋ",
+    "targetLanguage": "የግብ ቋንቋ",
+    "enterText": "ጽሁፍ ያስገቡ...",
+    "translate": "ተርጉም"
+  },
+  "academy": {
+    "title": "ብራይል የመማሪያ አካዳሚ",
+    "lessons": "ትምህርቶች",
+    "startLearning": "መማር ይጀምሩ",
+    "backToTools": "ወደ መሳሪያዎች ተመለስ"
+  },
+  "home": {
+    "startTranslating": "ትርጉም ይጀምሩ",
+    "learnBraille": "ብራይል ይማሩ",
+    "languagesSupported": "የተደገፉ ቋንቋዎች",
+    "yourTranslations": "የእርስዎ ትርጉሞች",
+    "availableLessons": "የሚገኙ ትምህርቶች",
+    "features": "ዋና ባህሪያት",
+    "powerfulFeatures": "ኃይለኛ ባህሪያት",
+    "textToBrailleDesc": "ጽሁፍን ወደ ብራይል ወዲያውኑ ይተርጉሙ",
+    "brailleToTextDesc": "ብራይልን ወደ ጽሁፍ ይለውጡ",
+    "voiceToBrailleDesc": "ድምፅ ግብዓት ወደ ብራይል ትርጉም",
+    "imageToBrailleDesc": "ምስሎችን ወደ ብራይል ይቀይሩ",
+    "tryIt": "እንደዚህ ይሞክሩ →",
+    "multiLanguageSupport": "ብዙ ቋንቋ ድጋፍ",
+    "multiLanguageDesc": "አማርኛ፣ ኦሮምኛ፣ ትግርኛ፣ አፋር፣ ሶማሊ፣ እንግሊዘኛ፣ አረብኛ እና ሌሎች ቋንቋዎችን ይደግፋል",
+    "realTimeTranslation": "በቀጥታ ትርጉም",
+    "realTimeDesc": "ወዲያውኑ ትርጉም ከቀጥታ ቅድመ-እይታ እና ዘመናዊ ምክሮች ጋር",
+    "interactiveLearning": "በይነተገናኝ ትምህርት",
+    "interactiveDesc": "የጨዋታ ትምህርቶች፣ ፈተናዎች እና የእድገት ትንተና"
+  },
+  "common": {
+    "save": "አስቀምጥ",
+    "cancel": "ተወው",
+    "delete": "ሰርዝ",
+    "edit": "አርም",
+    "close": "ዝጋ",
+    "back": "ተመለስ",
+    "next": "ቀጣይ",
+    "previous": "ያለፈ",
+    "start": "ጀምር"
+  }
+}

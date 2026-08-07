@@ -1,0 +1,52 @@
+{
+  "app": {
+    "name": "ዕይታ-ET Braille Translator",
+    "tagline": "ዓወታዊ ብራይል ትርጉም መድረክ"
+  },
+  "nav": {
+    "home": "መንስእ",
+    "translate": "ትርጉም",
+    "academy": "ኣካዳሚ",
+    "dashboard": "ዳሽቦርድ",
+    "admin": "ኣስተዳዳሪ",
+    "settings": "ምርጫ"
+  },
+  "translate": {
+    "title": "ዓዲ ትርጉም",
+    "textToBraille": "ጽሑፍ ናብ ብራይል",
+    "brailleToText": "ብራይል ናብ ጽሑፍ",
+    "input": "ኣብነት",
+    "output": "ውጽኢት",
+    "translate": "ተርጉም"
+  },
+  "home": {
+    "startTranslating": "ትርጉም ይጅምሩ",
+    "learnBraille": "ብራይል ተማሃሩ",
+    "languagesSupported": "ቋንቋታት ዝድግፉ",
+    "yourTranslations": "ትርጉምኩም",
+    "availableLessons": "ትምህርትታት እተርከብ",
+    "features": "መሳርሒታት",
+    "powerfulFeatures": "ናይ ሓይሊ መሳርሒታት",
+    "textToBrailleDesc": "ጽሑፍ ናብ ብራይል ብኡንብኡ ተርጉም",
+    "brailleToTextDesc": "ብራይል ናብ ጽሑፍ ምውሳድ",
+    "voiceToBrailleDesc": "ድምፂ ናብ ብራይል ትርጉም",
+    "imageToBrailleDesc": "ስእሊ ናብ ብራይል ምውሳድ",
+    "tryIt": "እንተዘይኮይኑ ፈትንዎ →",
+    "multiLanguageSupport": "ድጋፍ ብዙሕ ቋንቋ",
+    "multiLanguageDesc": "ትግርኛ፣ አማርኛ፣ ኦሮምኛ፣ አፋር፣ ሶማሊ፣ እንግሊዘኛ፣ አረብኛ እና ካልኦት ቋንቋታት ይድግፍ",
+    "realTimeTranslation": "ብኡንብኡ ትርጉም",
+    "realTimeDesc": "ብኡንብኡ ትርጉም ምስ ቀጥታዊ ቅድመ-እይታ እና ምክር ምስታይ",
+    "interactiveLearning": "ተዋሳኢ ትምህርቲ",
+    "interactiveDesc": "ትምህርቲ ጸወታ፣ ፈተናታት እና ምክትላ ዕቤት"
+  },
+  "common": {
+    "save": "ኣስቀምጥ",
+    "cancel": "ኣትርፍ",
+    "delete": "ሰርዝ",
+    "edit": "ኣርም",
+    "close": "ዕጸዋ",
+    "back": "ናብ ኣቐዲም",
+    "next": "ቀጺሉ",
+    "previous": "ኣቐዲሙ"
+  }
+}

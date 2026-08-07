@@ -1,0 +1,52 @@
+{
+  "app": {
+    "name": "ዕይታ-ET Braille Translator",
+    "tagline": "Platform tarjumaadda Braille ee caalamka"
+  },
+  "nav": {
+    "home": "Guriga",
+    "translate": "Tarjumaad",
+    "academy": "Akadeemiyada",
+    "dashboard": "Dashboard",
+    "admin": "Maamul",
+    "settings": "Dejinta"
+  },
+  "translate": {
+    "title": "Goobta Tarjumaadda",
+    "textToBraille": "Qoraalka u Braille",
+    "brailleToText": "Braille u Qoraal",
+    "input": "Gali",
+    "output": "Soo baxa",
+    "translate": "Tarjumaad"
+  },
+  "home": {
+    "startTranslating": "Bilow Tarjumaadda",
+    "learnBraille": "Baro Braille",
+    "languagesSupported": "Luuqadaha La Taageeray",
+    "yourTranslations": "Tarjumahaaga",
+    "availableLessons": "Casharrada La Heli Karo",
+    "features": "Sifooyinka",
+    "powerfulFeatures": "Sifooyin Awood leh",
+    "textToBrailleDesc": "Qoraalka u Braille si degdeg ah u tarjumaad",
+    "brailleToTextDesc": "Braille u qoraal u rog",
+    "voiceToBrailleDesc": "Codka u Braille tarjumaad",
+    "imageToBrailleDesc": "Sawirka u Braille u rog",
+    "tryIt": "Isku day →",
+    "multiLanguageSupport": "Taageerada Luuqadaha Badan",
+    "multiLanguageDesc": "Soomaali, Af Amaara, Oromoo, Tigrinya, Afar, Ingiriis, Carabi iyo kuwo kale oo badan waa la taageeraa",
+    "realTimeTranslation": "Tarjumaad Xaqiiqda Ah",
+    "realTimeDesc": "Tarjumaad degdeg ah oo leh muujinta tooska ah iyo talooyin xirfad leh",
+    "interactiveLearning": "Waxbarashada Isdhexgalka",
+    "interactiveDesc": "Casharro ciyaar ah, imtixaannada iyo raadinta horumarka"
+  },
+  "common": {
+    "save": "Keydin",
+    "cancel": "Jooji",
+    "delete": "Tirtir",
+    "edit": "Wax ka beddel",
+    "close": "Xidh",
+    "back": "Dib u noqo",
+    "next": "Xiga",
+    "previous": "Hore"
+  }
+}
